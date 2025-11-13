@@ -1,0 +1,16 @@
+git status
+git add .
+git commit -m "initial commit"
+git checkout -b feature-auth
+git add .
+git commit -m "Initial commit on feature"
+git checkout main
+git add .
+git commit -m "2nd commit on main"
+git merge feature-auth
+git add .
+git commit -m "merge branch feature"
+git status
+git remote add origin https://github.com/X00229678-Ishaan/ca1ex2-repo.git
+git push -u origin main
+git pull
